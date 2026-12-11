@@ -54,12 +54,35 @@ st.markdown("""
         font-size: 16px;
     }
 
-    div[data-testid="stMetric"] {
-        background: white;
-        padding: 15px;
-        border-radius: 12px;
-        border: 1px solid #e5eaf0;
-    }
+    /* Premium Dashboard Metric Cards */
+div[data-testid="stMetric"] {
+    background: linear-gradient(135deg, #172554, #1e3a5f) !important;
+    padding: 24px 20px;
+    border-radius: 16px;
+    border: 1px solid #315477;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+/* Metric Labels */
+div[data-testid="stMetric"] [data-testid="stMetricLabel"] {
+    color: #cbd5e1 !important;
+    font-size: 15px !important;
+}
+
+/* Metric Values */
+div[data-testid="stMetric"] [data-testid="stMetricValue"] {
+    color: #ffffff !important;
+    font-size: 30px !important;
+    font-weight: 700 !important;
+}
+
+/* Hover Effect */
+div[data-testid="stMetric"]:hover {
+    border: 1px solid #38bdf8;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(56, 189, 248, 0.15);
+}
 
     .section-title {
         font-size: 22px;
