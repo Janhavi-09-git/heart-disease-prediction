@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+venv/
+.streamlit/
+models/*.joblib
+data/*.csv
+results/*.csv
